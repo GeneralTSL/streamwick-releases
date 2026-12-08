@@ -10,7 +10,7 @@ Get the latest **StreamWick-Setup.exe** from the [Releases page](../../releases/
 
 - Windows 10 or 11, 64-bit.
 - Windows may show "Windows protected your PC" because the installer isn't code-signed yet: click **More info → Run anyway**.
-- StreamWick updates itself. When a new version is ready, a pop-up asks you to **Restart now** or **Later**. It never restarts by itself in the middle of a stream.
+- StreamWick updates itself. When it opens, it checks for a new version and shows what's new, with **Update now** or **Skip for now**. If an update arrives while it's open, a pop-up asks you to **Restart now** or **Later**. It never restarts by itself in the middle of a stream, and it backs up your data before every update.
 
 ## What happens after you install
 
@@ -31,7 +31,7 @@ You can skip the guide and run it again later from the **Setup** page (**Run the
 
 Open the **Setup** page from the sidebar:
 
-- **Twitch:** make a free app key on Twitch's developer site (the page shows each step), then press **Connect my channel**, open twitch.tv/activate and enter the code shown.
+- **Twitch:** keep **StreamWick's Twitch app** selected (no keys to make), press **Connect my channel**, open twitch.tv/activate and enter the code shown. Advanced users can pick **My own app keys** instead.
 - **YouTube (optional):** connect it the same way with a Google sign-in. It takes a few more steps, and the page walks you through each one.
 - **Sound tools (optional):** one click installs extra sound tools so you can play sounds louder than 100% and upload more audio types.
 
@@ -56,7 +56,12 @@ Hover any **?** in the dashboard for a short explanation.
 
 - **Closing the window doesn't stop StreamWick.** It keeps running in the system tray (bottom-right of the taskbar) so your alerts and bot stay on. To quit fully, right-click the tray icon and choose **Quit StreamWick**.
 - **Your data stays on your PC.** StreamWick makes a backup every day by itself.
+- **No message in chat unless you want one.** To have StreamWick say something in chat when it starts, write it on the **Commands** page under **Startup message**.
 - **Need help?** On the Setup page, open **Need help? → Copy diagnostics** and paste the report when you ask. It hides your keys automatically.
+
+## Privacy
+
+StreamWick runs on your PC and sends nothing to its maker. What it stores and where your data goes: [Privacy & Terms](https://generaltsl.online/streamwick/privacy/).
 
 ## License
 
